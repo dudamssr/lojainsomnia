@@ -1,0 +1,496 @@
+type: collection.insomnia.rest/5.0
+name: Scratch Pad
+meta:
+  id: wrk_scratchpad
+  created: 1756466069592
+  modified: 1756466069592
+  description: ""
+collection:
+  - name: Biblioteca
+    meta:
+      id: fld_31166db948374918ad0047956dd0c60e
+      created: 1756466488232
+      modified: 1756478032169
+      sortKey: -1756466488232
+      description: ""
+    children:
+      - name: Usuarios
+        meta:
+          id: fld_68b3b90f01984be3a04a94d480c62b60
+          created: 1756466543375
+          modified: 1756466543375
+          sortKey: -1756466543375
+          description: ""
+  - name: Livros
+    meta:
+      id: fld_8a0d02d514ce4dffa538504944cf0e04
+      created: 1756476889082
+      modified: 1756476889082
+      sortKey: -1756476889082
+      description: ""
+  - name: Musicas
+    meta:
+      id: fld_7b7fed13c3954b3085db1c2ea1d283b1
+      created: 1757080179120
+      modified: 1757082112780
+      sortKey: -1757080179120
+      description: ""
+  - name: Usuarios
+    meta:
+      id: fld_3fdbdf312d854ebd9515669c2ac4878d
+      created: 1757082119298
+      modified: 1757704650764
+      sortKey: -1757087214527
+      description: ""
+  - name: Possui
+    meta:
+      id: fld_b75e9a34607e432ebfecc3425d8a1ac8
+      created: 1757086548154
+      modified: 1757087755895
+      sortKey: -1757086548154
+      description: ""
+  - name: Playlist
+    meta:
+      id: fld_4570f10e71de495db5eb9211940d9022
+      created: 1757087880900
+      modified: 1757087880900
+      sortKey: -1757087880900
+      description: ""
+  - name: Playlist_musica
+    meta:
+      id: fld_5c00581c063e451384fc1154c39e0655
+      created: 1757090706736
+      modified: 1757090706736
+      sortKey: -1757090706736
+      description: ""
+  - name: Hotel
+    meta:
+      id: fld_1c6f2fb1c7b74befa649dd18a8004db6
+      created: 1757701347862
+      modified: 1757701347862
+      sortKey: -1757701347862
+      description: ""
+    children:
+      - name: Clientes
+        meta:
+          id: fld_dc3012f3d76b4fcca7a543c798844680
+          created: 1757704951742
+          modified: 1757704951742
+          sortKey: -1757704951742
+          description: ""
+      - name: Reservas
+        meta:
+          id: fld_d3c211da8551498abdc3bd53770e6225
+          created: 1757706388134
+          modified: 1758288041141
+          sortKey: -1757704951842
+          description: ""
+  - name: Loja de roupas
+    meta:
+      id: fld_cce7cdc08edf49a39452242804b1550f
+      created: 1758286611160
+      modified: 1758286611160
+      sortKey: -1758286611160
+      description: ""
+    children:
+      - name: Clientes
+        meta:
+          id: fld_361c63df38f94ca7a4b0871e3d5da0aa
+          created: 1758286633376
+          modified: 1758286697720
+          sortKey: -1758286697682
+          description: ""
+        children:
+          - url: http://localhost:3000/clientes
+            name: Buscar
+            meta:
+              id: req_4f095ef45967475f97532576d64a07e9
+              created: 1758286745754
+              modified: 1758286745754
+              isPrivate: false
+              description: ""
+              sortKey: -1757996589280.5
+            method: GET
+            headers:
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/clientes
+            name: Cadastrar
+            meta:
+              id: req_86eac01d5237461e994eb4f7ccec9219
+              created: 1758286798277
+              modified: 1758286825978
+              isPrivate: false
+              description: ""
+              sortKey: -1758141646144.75
+            method: POST
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                		"id": "17",
+                		"nome": "Eduarda Massaro",
+                		"email": "eduarda@gmail.com",
+                		"cpf": "7777777777",
+                		"telefone": "1777777777",
+                		"endereço": "Rua das Aves"
+                	}
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/clientes
+            name: Listar
+            meta:
+              id: req_a51c2d2f7be242e9b8d4c95d910d6617
+              created: 1758288826379
+              modified: 1758288826379
+              isPrivate: false
+              description: ""
+              sortKey: -1757851532416.25
+            method: GET
+            headers:
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+      - name: Produtos
+        meta:
+          id: fld_2b2e10f89e8f4bd2b79ea9bbca33946f
+          created: 1758287431899
+          modified: 1758287437015
+          sortKey: -1758286697782
+          description: ""
+        children:
+          - url: http://localhost:3000/produtos
+            name: Listar
+            meta:
+              id: req_6c5ce34d72b34575b76123afb776b93a
+              created: 1758287440701
+              modified: 1758287465432
+              isPrivate: false
+              description: ""
+              sortKey: -1758287440701
+            method: GET
+            headers:
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/produtos
+            name: Buscar
+            meta:
+              id: req_37d6e2ed47d441b0a249d8c209f40c69
+              created: 1758287477078
+              modified: 1758287477078
+              isPrivate: false
+              description: ""
+              sortKey: -1758287071855
+            method: GET
+            headers:
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/produtos
+            name: Cadastrar
+            meta:
+              id: req_cc617f4e360d4965a50fb2046e1294c1
+              created: 1758287492225
+              modified: 1758287552702
+              isPrivate: false
+              description: ""
+              sortKey: -1758286887432
+            method: POST
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                    "id":"10",
+                    "nome": "Blusa de algodão",
+                    "descricao":"Blusa de algodão básica branca",
+                    "preço":"100,00",
+                    "quant estoque":"40"
+                    }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/produtos/10
+            name: Alterar
+            meta:
+              id: req_b9a9d1b2642a4d9b91295460afba86cf
+              created: 1758287807689
+              modified: 1758287819068
+              isPrivate: false
+              description: ""
+              sortKey: -1758286795220.5
+            method: PUT
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                    "id":"10",
+                    "nome": "Blusa de algodão",
+                    "descricao":"Blusa de algodão básica branca",
+                    "preço":"100,00",
+                    "quant estoque":"50"
+                    }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/produtos/10
+            name: Apagar
+            meta:
+              id: req_98c179bc4427456faeb6b1ff2c95c498
+              created: 1758288021343
+              modified: 1758288024008
+              isPrivate: false
+              description: ""
+              sortKey: -1758286726061.875
+            method: DELETE
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                    "id":"10",
+                    "nome": "Blusa de algodão",
+                    "descricao":"Blusa de algodão básica preta",
+                    "preço":"100,00",
+                    "quant estoque":"50"
+                    }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+      - name: Registros
+        meta:
+          id: fld_f33fe8085c1646aaa5fe3cb5bfd5ad03
+          created: 1758288058755
+          modified: 1758288062131
+          sortKey: -1758286697882
+          description: ""
+        children:
+          - url: http://localhost:3000/registros
+            name: Listar
+            meta:
+              id: req_b04c45e7374d4182b39815ac2db4a4a6
+              created: 1758288103542
+              modified: 1758288132198
+              isPrivate: false
+              description: ""
+              sortKey: -1758288103542
+            method: GET
+            headers:
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/registros
+            name: Buscar
+            meta:
+              id: req_7832773789da415a934372172f93d211
+              created: 1758288141960
+              modified: 1758288141960
+              isPrivate: false
+              description: ""
+              sortKey: -1758287772121.5
+            method: GET
+            headers:
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/registros
+            name: Cadastrar
+            meta:
+              id: req_c4a77d8f725f418096d05c6c1c86b2b7
+              created: 1758288168924
+              modified: 1758288207324
+              isPrivate: false
+              description: ""
+              sortKey: -1758287606411.25
+            method: POST
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                 "id":"12",
+                    "cliente": "Eduarda Massaro",
+                    "produto":"Blusa de algodão",
+                    "quantidade":"1",
+                    "data da compra":"15/09/2025",
+                    "status":"pendente"
+                    
+                    }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/registros/12
+            name: Alterar
+            meta:
+              id: req_2bfeee58b1cd43418700f0a88aa56ae9
+              created: 1758288223082
+              modified: 1758288247444
+              isPrivate: false
+              description: ""
+              sortKey: -1758287523556.125
+            method: PUT
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                 "id":"12",
+                    "cliente": "Eduarda Massaro",
+                    "produto":"Blusa de algodão amarela",
+                    "quantidade":"1",
+                    "data da compra":"15/09/2025",
+                    "status":"pendente"
+                    
+                    }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/registros/12
+            name: Apagar
+            meta:
+              id: req_a94135b715b9492cbb9e17fcd7a165ce
+              created: 1758288388163
+              modified: 1758288409795
+              isPrivate: false
+              description: ""
+              sortKey: -1758287461414.7812
+            method: DELETE
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                 "id":"12",
+                    "cliente": "Eduarda Massaro",
+                    "produto":"Blusa de algodão amarela",
+                    "quantidade":"1",
+                    "data da compra":"15/09/2025",
+                    "status":"enviado"
+                    
+                    }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_99d30891da4bdcebc63947a8fc17f076de878684
+    created: 1756466104785
+    modified: 1756466104785
+environments:
+  name: Base Environment
+  meta:
+    id: env_99d30891da4bdcebc63947a8fc17f076de878684
+    created: 1756466104610
+    modified: 1756466104610
+    isPrivate: false
